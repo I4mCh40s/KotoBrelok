@@ -56,7 +56,7 @@ const Hero: React.FC = () => {
                 
                 {/* Main Central Image */}
                 <div className="absolute w-[60%] lg:w-[55%] shadow-2xl rounded-[2.5rem] border-8 border-white overflow-hidden transform rotate-[-3deg] hover:rotate-0 transition-all duration-700 z-20 group cursor-pointer">
-                    <img src="./images/7.jpg" alt="Main Cat Keychain" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                    <img src="/images/7.jpg" alt="Main Cat Keychain" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
                     <div className="absolute bottom-5 left-5 right-5 bg-white/90 backdrop-blur-sm rounded-xl p-3 shadow-lg flex items-center gap-3">
                         <div className="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></div>
                         <p className="text-sm font-bold text-brand-brown">100% Сходство</p>
@@ -65,7 +65,7 @@ const Hero: React.FC = () => {
 
                 {/* Floating Top Right (Real vs Toy) */}
                 <div className="absolute top-4 right-4 lg:right-8 w-[40%] shadow-xl rounded-[2rem] border-4 border-white overflow-hidden transform translate-y-12 rotate-[6deg] hover:rotate-[3deg] transition-all duration-500 z-10 animate-float-slow">
-                    <img src="./images/1.jpg" alt="Real vs Toy" className="w-full h-full object-cover" />
+                    <img src="/images/1.jpg" alt="Real vs Toy" className="w-full h-full object-cover" />
                 </div>
 
                 {/* Floating Bottom Left (Process) */}
