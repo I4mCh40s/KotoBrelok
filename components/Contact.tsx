@@ -19,15 +19,15 @@ const Contact: React.FC = () => {
               <ul className="space-y-4">
                 <li className="flex justify-between items-center border-b border-orange-200 pb-2">
                   <span className="text-gray-700">Индивидуальный брелок</span>
-                  <span className="font-bold text-brand-accent text-xl">2 500 ₽</span>
+                  <span className="font-bold text-brand-accent text-xl">1 800 ₽</span>
                 </li>
-                <li className="flex justify-between items-center border-b border-orange-200 pb-2">
+                {/* <li className="flex justify-between items-center border-b border-orange-200 pb-2">
                   <span className="text-gray-700">Фигурка на подставке</span>
                   <span className="font-bold text-brand-accent text-xl">3 500 ₽</span>
-                </li>
+                </li> */}
                 <li className="flex justify-between items-center">
                   <span className="text-gray-700">Доставка по РФ</span>
-                  <span className="font-bold text-brand-accent text-xl">350 ₽</span>
+                  <span className="font-bold text-brand-accent text-xl">400-700 ₽</span>
                 </li>
               </ul>
             </div>

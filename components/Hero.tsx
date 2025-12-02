@@ -65,7 +65,7 @@ const Hero: React.FC = () => {
 
                 {/* Floating Top Right (Real vs Toy) */}
                 <div className="absolute top-4 right-4 lg:right-8 w-[40%] shadow-xl rounded-[2rem] border-4 border-white overflow-hidden transform translate-y-12 rotate-[6deg] hover:rotate-[3deg] transition-all duration-500 z-10 animate-float-slow">
-                    <img src="/images/1.jpg" alt="Real vs Toy" className="w-full h-full object-cover" />
+                    <img src="/images/11.jpg" alt="Real vs Toy" className="w-full h-full object-cover" />
                 </div>
 
                 {/* Floating Bottom Left (Process) */}

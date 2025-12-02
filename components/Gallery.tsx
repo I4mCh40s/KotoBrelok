@@ -2,12 +2,12 @@ import React from 'react';
 import { GalleryItem } from '../types';
 
 const galleryItems: GalleryItem[] = [
-  { id: 1, src: "/images/1.jpg", caption: "Сиамский красавец" },
-  { id: 2, src: "/images/2.jpg", caption: "Пушистый рыжик" },
-  { id: 3, src: "/images/3.jpg", caption: "Британская леди" },
-  { id: 4, src: "/images/4.jpg", caption: "Сфинкс и его глаза" },
-  { id: 5, src: "/images/5.jpg", caption: "Полосатый друг" },
-  { id: 6, src: "/images/6.jpg", caption: "Трехцветное счастье" },
+  { id: 1, src: "/images/66.jpg", caption: "Сиамский красавец" },
+  { id: 2, src: "/images/22.jpg", caption: "Пушистый рыжик" },
+  { id: 3, src: "/images/33.jpg", caption: "Британская леди" },
+  { id: 4, src: "/images/55.jpg", caption: "Сфинкс и его глаза" },
+  { id: 5, src: "/images/11.jpg", caption: "Полосатый друг" },
+  { id: 6, src: "/images/44.jpg", caption: "Трехцветное счастье" },
 ];
 
 const Gallery: React.FC = () => {
