@@ -17,7 +17,7 @@ const Footer: React.FC = () => {
                <Instagram size={24} />
              </a>
              {/* Mock social links */}
-             <a href="#" className="hover:text-brand-accent transition-colors font-bold">VK</a>
+             <a href="https://www.instagram.com/koto.brelok/" className="hover:text-brand-accent transition-colors font-bold">VK</a>
           </div>
 
           <div className="text-sm text-orange-200/60 flex items-center">
