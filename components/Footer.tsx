@@ -13,11 +13,9 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="flex space-x-6 mb-6 md:mb-0">
-             <a href="#" className="hover:text-brand-accent transition-colors">
+             <a href="https://www.instagram.com/koto.brelok/" target="_blank" rel="noopener noreferrer" aria-label="KOTO.BRELOK Instagram" className="hover:text-brand-accent transition-colors">
                <Instagram size={24} />
              </a>
-             {/* Mock social links */}
-             <a href="https://www.instagram.com/koto.brelok/" className="hover:text-brand-accent transition-colors font-bold">VK</a>
           </div>
 
           <div className="text-sm text-orange-200/60 flex items-center">

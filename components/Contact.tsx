@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageCircle, Send } from 'lucide-react';
+import { MessageCircle, Send, Instagram } from 'lucide-react';
 
 const Contact: React.FC = () => {
   return (
@@ -47,20 +47,32 @@ const Contact: React.FC = () => {
               <MessageCircle size={48} className="text-brand-accent" />
             </div>
             
-            <h3 className="text-2xl font-bold text-brand-brown mb-4 relative z-10">Напишите нам в Telegram</h3>
+            <h3 className="text-2xl font-bold text-brand-brown mb-4 relative z-10">Напишите нам</h3>
             <p className="text-gray-600 mb-8 max-w-sm relative z-10">
               Менеджер Елизавета ответит на все вопросы и поможет оформить заказ.
             </p>
             
-            <a 
-              href="https://t.me/kotobrelok" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-flex items-center px-8 py-4 bg-[#0088cc] hover:bg-[#0077b5] text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 relative z-10 w-full justify-center sm:w-auto"
-            >
-              <Send className="mr-2" size={20} />
-              Перейти в Telegram
-            </a>
+            <div className="w-full max-w-md flex flex-col sm:flex-row gap-4 relative z-10">
+              <a
+                href="https://t.me/kotobrelok"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center flex-1 px-6 py-3 bg-[#0088cc] hover:bg-[#0077b5] text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
+              >
+                <Send className="mr-2" size={18} />
+                Telegram
+              </a>
+
+              <a
+                href="https://www.instagram.com/koto.brelok/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center flex-1 px-6 py-3 bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 hover:opacity-95 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
+              >
+                <Instagram className="mr-2" size={18} />
+                Instagram
+              </a>
+            </div>
           </div>
 
         </div>
