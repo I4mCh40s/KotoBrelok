@@ -54,7 +54,7 @@ const Contact: React.FC = () => {
             
             <div className="w-full max-w-md flex flex-col sm:flex-row gap-4 relative z-10">
               <a
-                href="https://t.me/kotobrelok"
+                href="https://t.me/lizagolb"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center flex-1 px-6 py-3 bg-[#0088cc] hover:bg-[#0077b5] text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"

@@ -21,7 +21,10 @@ const Footer: React.FC = () => {
           <div className="text-sm text-orange-200/60 flex items-center">
             <span>Made with</span>
             <Heart size={14} className="mx-1 text-red-500 fill-current" />
-            <span>for cat lovers</span>
+            <span>by </span>
+            <a href="https://t.me/vitalyiam" target="_blank" rel="noopener noreferrer" className="hover:text-brand-accent transition-colors ml-1">
+              Vitaly
+            </a>
           </div>
         </div>
       </div>
